@@ -3,6 +3,6 @@ layout: null
 ---
 
 
-# [Chaojia Yu's Blog](/posts/)
+# [Chaojia Yu&#39;s Blog](/posts/)
 
-Here is my thoughts.
+Here are my thoughts.
